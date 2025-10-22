@@ -33,13 +33,13 @@ Yes, outcomes matter most. I want to ship features that users love, fix bugs tha
 
 People repeatedly asked me how I measured productivity at [Felt](https://felt.com). Over the course of 4.5 years, I arrived at a system that _seemed_ to work. It encouraged and motivated the team to release products at an incredible pace. It allowed me to see where everyone stood and helped make adjustments where needed.
 
-$$f(\text{output}) = \text{outcome}$$
+$$ f(\text{output}) = \text{outcome} $$
 
 ## The North Star: Don’t Burden Your Engineers
 
 **The most important principle that guided everything: the bulk of the “paperwork” should fall on management, not individual contributors.** Of course, it’s important to keep the [busywork](https://www.paulgraham.com/makersschedule.html) to a minimum for productivity’s sake. But more importantly, if you want a system that people won’t try to game, overtly or covertly, you want a system people won’t hate.
 
-$$\frac{\text{Manager Time}}{\text{Engineer Time}} \gg 1$$
+$$ \frac{\text{Manager Time}}{\text{Engineer Time}} \gg 1 $$
 
 ## The System
 
@@ -157,7 +157,7 @@ Here’s what I want you to take away from this: measurement isn’t the enemy. 
 
 When you measure the wrong things—lines of code, number of commits, hours logged—you create dysfunction. **When you burden engineers with measurement overhead, you reduce productivity instead of improving it and create enemies.** When you use metrics as a weapon to punish people, you destroy trust.
 
-$$\text{Trust} = \frac{\text{Transparency} \times \text{Fairness}}{\text{Surveillance}}$$
+$$ \text{Trust} = \frac{\text{Transparency} \times \text{Fairness}}{\text{Surveillance}} $$
 
 But when you measure thoughtfully, with respect for people’s time and a focus on visibility rather than control, measurement becomes valuable. It helps you see what’s actually happening. It helps you identify problems early. It helps you understand patterns and improve over time. It helps you, as well as the people being measured.
 
