@@ -206,7 +206,7 @@ Example: Suppose you want to display `example.jpg` whose path is `/src/assets/im
 
 <!-- OR -->
 
-![something](../../assets/images/example.jpg)
+![something](../../../assets/images/example.jpg)
 
 <!-- Using img tag or Image component won't work ❌ -->
 <img src="@/assets/images/example.jpg" alt="something">
