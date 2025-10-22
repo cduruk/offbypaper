@@ -4,47 +4,116 @@
   /* ===== Override default Tailwind Typography styles ===== */
   .app-prose {
     @apply prose;
+    @apply font-sans;
 
     h1,
     h2,
     h3,
     h4,
+    h5,
+    h6,
     th {
-      @apply mb-3 text-foreground;
+      @apply mb-3 text-foreground font-sans font-bold tracking-tight;
+      line-height: 1.2;
     }
 
-    h3 {
-      @apply italic;
+    h1::before,
+    h2::before,
+    h3::before,
+    h4::before,
+    h5::before,
+    h6::before {
+      color: var(--color-accent);
+      font-weight: 600;
+    }
+
+    h1::before {
+      content: "# ";
+    }
+    h2::before {
+      content: "## ";
+    }
+    h3::before {
+      content: "### ";
+    }
+    h4::before {
+      content: "#### ";
+    }
+    h5::before {
+      content: "##### ";
+    }
+    h6::before {
+      content: "###### ";
     }
 
     p,
-    strong,
     ol,
     ul,
     figcaption,
     table,
+    strong,
     code {
       @apply text-foreground;
     }
 
+    strong {
+      font-weight: 600;
+      background-image: linear-gradient(
+        transparent 65%,
+        rgba(255, 243, 205, 0.9) 65%
+      );
+      background-size: 100% 100%;
+      padding: 0 0.1em;
+    }
+
+    p,
+    ol,
+    ul {
+      margin-block: 0.5em;
+    }
+
     a {
-      @apply break-words text-foreground decoration-dashed underline-offset-4 hover:text-accent focus-visible:no-underline;
+      @apply break-words text-foreground focus-visible:no-underline;
+      border-block-end: 3px solid var(--color-accent);
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease, outline 0.2s ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      background-color: var(--color-accent-hover);
+      color: #ffffff;
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
     }
 
     ul {
       @apply overflow-x-clip;
+      list-style: none;
+      padding-inline-start: 2ch;
     }
 
-    li {
-      @apply marker:text-accent;
+    ul li {
+      text-indent: -2ch;
+    }
+
+    ul > li::before {
+      content: "* ";
+      color: var(--color-accent);
+      font-weight: 600;
     }
 
     hr {
-      @apply border-border;
+      border: none;
+      border-block-start: 3px dotted var(--color-border);
+      margin-block: 1em;
     }
 
     img {
       @apply mx-auto border border-border;
+      border-width: 3px;
+      border-color: var(--color-background-pre);
+      border-radius: 5px;
     }
 
     figcaption {
@@ -67,7 +136,9 @@
     }
 
     code {
-      @apply rounded bg-muted/75 p-1 break-words text-foreground before:content-none after:content-none;
+      @apply rounded p-1 break-words text-foreground before:content-none after:content-none;
+      background-color: var(--color-background-code);
+      font-family: var(--font-mono);
     }
 
     .astro-code code {
@@ -75,7 +146,11 @@
     }
 
     blockquote {
-      @apply border-s-accent/80 break-words opacity-80;
+      @apply break-words opacity-80;
+      border-inline-start: 3px solid var(--color-border);
+      padding-inline-start: 1em;
+      color: var(--color-muted);
+      font-style: italic;
     }
 
     details {
@@ -88,6 +163,34 @@
 
     pre {
       @apply focus-visible:border-transparent focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-dashed;
+      background-color: var(--color-background-pre);
+      border: 1px solid var(--color-border);
+      border-radius: 5px;
+      padding: 1em;
+      line-height: 1.4;
+    }
+
+    nav#TableOfContents {
+      background-color: var(--color-background-toc);
+      border: 1px solid var(--color-border);
+      border-radius: 5px;
+      max-inline-size: 18.75rem;
+      padding: 0.75rem;
+    }
+
+    nav#TableOfContents ul {
+      list-style: none;
+      padding-inline-start: 0;
+    }
+
+    nav#TableOfContents ul > li::before {
+      content: none;
+    }
+
+    nav#TableOfContents a {
+      border: none;
+      text-decoration: none;
+      color: inherit;
     }
   }
 
