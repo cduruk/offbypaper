@@ -203,10 +203,18 @@
     @apply bg-(--shiki-dark-bg) text-(--shiki-dark) [&_span]:text-(--shiki-dark);
   }
 
-  /* Katex text color */
+  p:has(> span.katex) {
+    display: block;
+    text-align: center;
+  }
+
+  span.katex {
+    @apply text-xl;
+  }
+
   .prose .katex-display {
     @apply text-foreground;
-  }
+  } 
 
   /* Styles for Shiki transformers */
   /* https://shiki.style/packages/transformers */
